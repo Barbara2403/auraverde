@@ -1,25 +1,26 @@
 const DB_RAMOS = {
     chicos: [
-        { n: "Ramo Chico Lirios", d: "2 Lirios + Astromelia", p: 200 },
-        { n: "Ramo Chico de Gerberas", d: "6 Gerberas", p: 220 },
-        { n: "Ramo Chico de Rosas", d: "12 Rosas", p: 300 }
+        { n: "Ramo Chico Lirios", d: "2 Lirios + Astromelia", p: 220 },
+        { n: "Ramo Chico de Gerberas", d: "6 Gerberas", p: 240 },
+        { n: "Ramo Chico de Rosas", d: "12 Rosas", p: 320 }
     ],
     medianos: [
-        { n: "Ramo Mediano Girasoles", d: "4 Girasoles + 6 Rosas", p: 310 },
-        { n: "Ramo Mediano Gerberas", d: "10 Gerberas", p: 320 },
-        { n: "Ramo Mediano Lirios", d: "3 Lirios + 4 Gerberas", p: 325 },
-        { n: "Ramo Mediano Rosas", d: "18 Rosas", p: 410 },
+        { n: "Ramo Mediano Girasoles", d: "4 Girasoles + 6 Rosas", p: 350 },
+        { n: "Ramo Mediano Gerberas", d: "10 Gerberas", p: 360 },
+        { n: "Ramo Mediano Lirios", d: "3 Lirios + 4 Gerberas", p: 370 },
+        { n: "Ramo Mediano Rosas", d: "18 Rosas", p: 450 },
         { n: "Ramo Mediano Rosas y Gerberas", d: "12 Rosas + 6 Gerberas", p: 440 },
         { n: "Ramo Mediano Lirios y Rosas", d: "12 Rosas + 3 Lirios", p: 450 }
     ],
     grandes: [
-        { n: "Ramo Grande Gerberas", d: "16 Gerberas", p: 480 },
-        { n: "Ramo Grande Rosas", d: "24 Rosas", p: 540 },
-        { n: "Ramo Grande Girasoles", d: "8 Girasoles + 12 Rosas", p: 560 },
-        { n: "Ramo Grande Lirios y Gerberas", d: "5 Lirios + 10 Gerberas", p: 590 },
-        { n: "Ramo Grande Hortensia", d: "Hortensia + 10 Gerberas + Astromelia", p: 600 },
-        { n: "Ramo Grande Rosas y Gerberas", d: "18 Rosas + 10 Gerberas", p: 670 },
-        { n: "Ramo Grande Lirios", d: "5 Lirios + 18 Rosas + 10 Gerberas", p: 920 }
+        { n: "Ramo Grande Gerberas", d: "16 Gerberas", p: 680 },
+        { n: "Ramo Grande Rosas", d: "24 Rosas", p: 700  },
+        { n: "Ramo Grande Girasoles", d: "8 Girasoles + 12 Rosas", p: 770 },
+        { n: "Ramo Grande Lirios y Gerberas", d: "5 Lirios + 10 Gerberas", p: 810 },
+        { n: "Ramo Grande Hortensia", d: "Hortensia + 10 Gerberas + Astromelia", p: 820 },
+        { n: "Ramo Grande Rosas y Gerberas", d: "18 Rosas + 10 Gerberas", p: 910 },
+        { n: "Ramo Grande Lirios", d: "5 Lirios + 18 Rosas + 10 Gerberas", p: 1220 },
+        { n: "Ramo Jimena", d: "10 Lirios + 24 Rosas + Perritos", p: 1825}
     ]
 };
 
